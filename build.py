@@ -217,6 +217,31 @@ APPS = [
             ],
         },
     },
+    {
+        "slug": "growdot", "dir": "GrowDot",
+        "name": {"ko": "그로우닷", "en": "GrowDot"},
+        "tagline": "몸무게를 잴 때마다 사진 한 장, 사진이 점이 되는 반려동물 몸무게 곡선",
+        "privacy": {"ko": "개인정보처리방침.md", "en": "PrivacyPolicy_en.md"},
+        "faq": {
+            "ko": [
+                ("크레딧이 뭐예요?", "무료로 쓸 때 반려동물 등록(5개), 월간호 영상 저장·병원용 PDF(3개), 체형 체크·카드·병원용 이미지(1개)에 쓰는 개수예요. 처음에 10개를 드리고, 설정 → 크레딧 → '광고 보고 크레딧 +5'로 채울 수 있어요. 마일스톤마다 2개가 더 들어와요. 몸무게 기록, 곡선 보기, 흐름 안내, 다이어트, 가족 초대, 전체 내보내기에는 쓰지 않아요."),
+                ("체중계 숫자를 잘못 읽었어요", "저장하기 전에 몸무게 칸에서 숫자를 고치거나 -/+로 맞출 수 있어요. 체중계 사진은 기본으로 이 기기 안에서 읽고 밖으로 보내지 않아요."),
+                ("반려동물을 안고 재고 싶어요", "몸무게 데이 화면에서 '안고 재기'를 켜고 내 몸무게를 한 번 적어 두면, 안고 잰 무게에서 빼서 반려동물 몸무게를 채워요. 내 몸무게는 이 기기에만 저장돼요."),
+                ("Gemini로 읽게 하려면?", "설정 → 사진 AI 읽기 → 'Gemini Key 쉽게 연결하기'에서 전송 동의 후 Google AI Studio에서 만든 본인 API Key를 붙여넣으면 돼요. 그때부터 체중계 사진과 예전 기록 사진이 이 기기에서 Google Gemini로 바로 전송돼요(개발자 서버 없음). 몸무게 데이의 반려동물 사진은 보내지 않아요. 같은 곳에서 동의 철회나 연결 끊기(Key 삭제)를 할 수 있어요."),
+                ("다른 기기에도 기록이 보이나요?", "설정 → 데이터의 'iCloud에 백업'(처음부터 켜짐)을 켜 두면 같은 Apple 계정의 내 iCloud에 저장돼요. 개발자 서버에는 저장되지 않아요. '전체 내보내기 (사진 + CSV)'로 파일을 따로 남길 수도 있어요."),
+                ("앱을 지웠다 다시 깔면 어떻게 되나요?", "설정이 처음으로 돌아가고 크레딧도 다시 10개로 시작해요. iCloud에 백업을 켜 두었다면 기록은 iCloud에서 다시 받아 와요. 업데이트할 때는 크레딧과 설정이 그대로예요."),
+                ("구매를 복원하고 싶어요", "설정 → 그로우닷 프로 → '구매 복원'을 눌러 주세요. 같은 Apple 계정이면 기기를 바꿔도 돌아와요. 프로는 App Store 가족 공유로 가족도 함께 쓸 수 있어요."),
+                ("구독을 해지하고 싶어요", "iPhone 설정 → Apple 계정 → 구독에서 해지할 수 있어요. 해지해도 이 기기의 기록은 그대로 남아요."),
+            ],
+            "en": [
+                ("What are credits?", "Free users spend credits to add a pet (5), save a monthly issue video or vet PDF (3), and make a body check, card, or vet image (1). You start with 10, get 5 more from Settings → Credits → Watch an ad, and 2 for each milestone. Logging, the curve, notes, diets, family invites, and full export never use credits."),
+                ("The scale number was read wrong", "Fix the number in the weight field or adjust it with -/+ before saving. Scale photos are read on this device by default and are not sent anywhere."),
+                ("Gemini reading", "In Settings → Photo AI Reading, agree to sharing and paste your own API key from Google AI Studio. Scale and record photos are then sent from this device straight to Google Gemini (no developer server). Weigh Day pet photos are never sent. You can withdraw consent or disconnect there."),
+                ("Restore purchases", "Settings → GrowDot Pro → Restore Purchases. Pro works with Family Sharing."),
+                ("Sync", "With Back up to iCloud on (the default), logs are stored in your own iCloud. Nothing is stored on developer servers."),
+            ],
+        },
+    },
 ]
 
 FILES = {"ko": "privacy.html", "en": "privacy-en.html", "ja": "privacy-ja.html"}
